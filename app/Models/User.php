@@ -68,4 +68,8 @@ class User extends Authenticatable
     {
         return $this->entries()->where('type', 'expense');
     }
+    public function pockets()
+    {
+    return $this->hasMany(Pocket::class);
+    }
 }
